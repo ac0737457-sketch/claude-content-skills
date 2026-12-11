@@ -12,7 +12,7 @@
     {
       "name": "claude-content-skills",
       "source": "./",
-      "description": "13 free Claude skills that run your whole reel factory \u2014 idea to leads. Content Factory (the one-command orchestrator) + Going Viral (strategy), AI Brain memory, Agent Reach (scrape Reddit/web + download reels), Reel Analyzer, Viral Hook Writer, Reel Scripter, Reel Builder, Caption & Hashtags, Content Repurposer, Content Calendar, and Comment Responder (comment \u2192 DM lead loop), and Content Research (research any niche \u2192 find what blew up \u2192 the playbook).",
+      "description": "Free Claude skills that run your content factory \u2014 from idea to leads and rendered videos. Includes Content Factory, Video Generator, Going Viral, AI Brain, Agent Reach, Reel Analyzer, Viral Hook Writer, Reel Scripter, Reel Builder, captions, repurposing, and more.",
       "author": {
         "name": "Ootto",
         "url": "https://www.ootto.ai"

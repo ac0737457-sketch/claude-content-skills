@@ -29,6 +29,7 @@ Claude "skills" that work like a whole content team in one install. The workflow
 | [Hook Mining](skills/hook-mining/SKILL.md) | Hook miner | **Feed it a CSV of hooks that actually performed** (Sandcastles export, your analytics, scraped competitors) — it ranks them, buckets them by psychological pattern, then remixes: the proven structure stays fixed, only the power words get swapped. The opposite of slop. |
 | [Reel Scripter](skills/reel-scripter/SKILL.md) | Scriptwriter | Turns the breakdown into a tight 30-45s original script — your words, the proven structure. |
 | [Reel Builder](skills/reel-builder/SKILL.md) | Editor | Assembles the whole reel: beat-by-beat script, on-screen text, the visual for each beat + caption — ready to shoot/render. |
+| [Video Generator](skills/video-generator/SKILL.md) | Video editor | Turns a topic, script, or supplied media into an actual rendered video file, using the existing project tools or an isolated Remotion project. |
 | [Humanizer](skills/humanizer/SKILL.md) | Editor | **Makes Claude sound like you, not like AI.** Run it on every script and caption before you post: it strips the AI tells (staged openers, forced triads, dashes everywhere, stock AI words, filler) without changing what you said. *(Bundled from [blader/humanizer](https://github.com/blader/humanizer), MIT.)* |
 | [Caption & Hashtags](skills/caption-and-hashtags/SKILL.md) | Copywriter | Caption, tiered hashtag set, and a first comment built for saves and reach. |
 | [Content Repurposer](skills/content-repurposer/SKILL.md) | Repurposer | Turns one blog post / podcast / video into 5+ reel ideas and outlines. |
@@ -163,7 +164,7 @@ Both copy the skills into `~/.claude/skills/`. Restart Claude Code and the skill
 ## How to use
 
 1. **The whole thing:** run `/content-factory` (or paste its prompt). Give it your niche, your @handle, a viral reel to model (optional), and a CTA keyword — it drives the full pipeline and hands you a finished reel + the lead loop.
-2. **One step:** run any skill on its own (e.g. `/viral-hook-writer`, `/reel-builder`) with your topic, audience, and goal.
+2. **One step:** run any skill on its own (e.g. `/viral-hook-writer`, `/reel-builder`, `/video-generator`) with your topic, audience, and goal.
 3. Post, then feed the winners back into your Obsidian vault (via [AI Brain](skills/ai-brain/SKILL.md)) so the factory compounds. Repeat 3× a day, rotating the angle.
 
 ## ⭐ Star this repo
