@@ -30,6 +30,7 @@ Claude "skills" that work like a whole content team in one install. The workflow
 | [Reel Scripter](skills/reel-scripter/SKILL.md) | Scriptwriter | Turns the breakdown into a tight 30-45s original script — your words, the proven structure. |
 | [Reel Builder](skills/reel-builder/SKILL.md) | Editor | Assembles the whole reel: beat-by-beat script, on-screen text, the visual for each beat + caption — ready to shoot/render. |
 | [Video Generator](skills/video-generator/SKILL.md) | Video editor | Turns a topic, script, or supplied media into an actual rendered video file, using the existing project tools or an isolated Remotion project. |
+| [Trend to Video](skills/trend-to-video/SKILL.md) | Trend analyst + video editor | Checks current trends and whether they are rising or fading, then turns the best-fit opportunity into a rendered short. |
 | [Humanizer](skills/humanizer/SKILL.md) | Editor | **Makes Claude sound like you, not like AI.** Run it on every script and caption before you post: it strips the AI tells (staged openers, forced triads, dashes everywhere, stock AI words, filler) without changing what you said. *(Bundled from [blader/humanizer](https://github.com/blader/humanizer), MIT.)* |
 | [Caption & Hashtags](skills/caption-and-hashtags/SKILL.md) | Copywriter | Caption, tiered hashtag set, and a first comment built for saves and reach. |
 | [Content Repurposer](skills/content-repurposer/SKILL.md) | Repurposer | Turns one blog post / podcast / video into 5+ reel ideas and outlines. |
@@ -52,13 +53,14 @@ The set referenced from [30 Claude skills to run your Instagram page](https://ww
 - [Comment Mining](skills/comment-mining/SKILL.md) — your audience already told you what to make.
 - [Content Audit](skills/content-audit/SKILL.md) — what to double down on, and what to stop.
 
-**Create — idea to finished reel (12)**
+**Create — idea to finished reel (14)**
 
 - [Virality](skills/virality/SKILL.md) — what our 100K+ winners and our flops did in the first 3 seconds, and the checklist every hook must pass.
 - [Humanizer](skills/humanizer/SKILL.md) — strip the AI tells from every script and caption before it goes out.
 - [Viral Hook Writer](skills/viral-hook-writer/SKILL.md) — ten ranked openings for the first three seconds.
 - [Reel Scripter](skills/reel-scripter/SKILL.md) — the winning hook turned into a full script in your voice.
 - [Reel Builder](skills/reel-builder/SKILL.md) — the whole reel, beat by beat.
+- [Trend to Video](skills/trend-to-video/SKILL.md) — analyze trend direction and turn an on-brand opportunity into a finished video.
 - [A/B Hook Tester](skills/ab-hook-tester/SKILL.md) — two hooks, one variable, a real answer.
 - [Carousel Builder](skills/carousel-builder/SKILL.md) — one idea, ten slides, a save at the end.
 - [Viral Carousel](skills/viral-carousel/SKILL.md) — find the carousels your niche saved, then build yours on their structure.
